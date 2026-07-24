@@ -1,0 +1,393 @@
+/* Home Page Content */
+
+.MDiv{
+	background-image: url(HeadingBG.jpg);
+	background-size: cover;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.VUI{
+	height: 100px;
+	border: 2px solid white;
+	border-radius: 30px;
+}
+
+.HName{
+	font-size: 32px;
+	font-weight: 600;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+
+.HTag{
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.HTags{
+	margin: 50px;
+	font-size: 20px;
+	font-weight: 600;
+}
+
+.MBImg{
+	height: 270px;
+	background-image: url(BG.jpg);
+	background-size: cover;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.MBHead{
+	font-size: 36px;
+	font-weight: 700;
+}
+
+.MBSubHead{
+	font-size: 26px;
+}
+
+.AButton{
+	color: white;
+}
+
+.MBButton{
+	height: 40px;
+	width: 150px;
+	border: 1px solid blue;
+	background: blue;
+	color: white;
+	border-radius: 5px;
+}
+
+.MBText{
+	height: 100px;
+}
+
+.MBImage{
+	height: 234px;
+	margin-top: 15px;
+	border: 2px solid pink;
+	border-radius: 50px;
+}
+
+.Abouts{
+	background-image: url(ProjectBG.jpg);
+	background-size: cover;
+}
+
+.AboutText{
+	font-size: 22px;
+}
+
+.Explanatory{
+	color: purple;
+	margin: 10px;
+	font-size: 32px;
+}
+
+/* Project Page Content */
+
+.ProjectTitle{
+	background: cyan;
+}
+
+.PHead{
+	height: 75px;
+	text-align: center;
+	font-size: 48px;
+	font-weight: 800;
+	background-image: url(HeadingBG.jpg);
+	background-size: cover;
+}
+
+.PItems{
+	height: 400px;
+	display: flex;
+	justify-content: space-evenly;
+	margin-top: 15px;
+	margin-bottom: 15px;
+}
+
+.PImg{
+	height: 400px;
+}
+
+.ProjectsImage{
+	background-image: url(ProjectBG.jpg);
+	background-size: cover;
+}
+
+.PublicW{
+	font-size: 40px;
+	text-align: center;
+}
+
+.ProjectFooter{
+	height: 300px;
+	background-image: url(FooterBG.jpg);
+	background-size: cover;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.PFooter{
+	width: 50%;
+	margin-left: 100px;
+	margin-top: 30px;
+}
+
+.PFHead{
+	font-size: 52px;
+	font-weight: 900;
+	color: purple;
+}
+
+.Pform{
+	width: 250px;
+	border: 2px solid #FFD1DC;
+	border-radius: 5px;
+	margin-top: 10px;
+	height: 20px;
+	background: #FFD1DC;
+}
+
+.PFMessage{
+	height: 75px;
+}
+
+.PFSubmit{
+	margin-top: 10px;
+	height: 25px;
+	border: 2px solid black;
+	border-radius: 5px;
+	background: hotpink;
+}
+
+::placeholder{
+  color: black;
+  opacity: 1;
+}
+
+.PFText{
+	font-size: 28px;
+	font-weight: 800;
+	color: purple;
+}
+
+.FContact{
+	font-size: 22px;
+	color: purple;
+}
+
+.LastDivBG{
+	border: 2px solid black;
+	font-size: 28px;
+	text-align: center;
+	background-image: url(LastDivBG.jpg);
+	background-size: cover;
+}
+
+/* Service Page Content */
+
+.Service{
+	background-image: url(ProjectBG.jpg);
+	background-size: cover;
+}
+
+.SProcessHead{
+	font-size: 48px;
+	font-weight: 700;
+	text-align: center;
+	color: purple;
+}
+
+.SImg{
+	height: 250px;
+	width: 375px;
+	border: 2px solid gray;
+	border-radius: 50px;
+}
+
+.SProcess{
+	display: flex;
+	justify-content: space-evenly;
+}
+
+/* About Page Content */
+
+.MyselfBox{
+	background-image: url(ProjectBG.jpg);
+	background-size: cover;
+}
+
+.AboutMyself{
+	display: flex;
+	justify-content: space-evenly;
+	border: 2px solid purple;
+}
+
+.MyselfImg{
+	height: 350px;
+	margin: 20px;
+	border: 5px solid purple;
+	border-radius: 100px;
+}
+
+.Myselftext{
+	font-size: 48px;
+	margin: 30px;
+	color: purple;
+}
+
+.ATools{
+	border: 2px solid purple;
+}
+
+.AToolsText{
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.SkillBox{
+	height: 180px;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.SkillBoxTextH{
+	font-size: 36px;
+	font-weight: 900;
+}
+
+.SkillBoxText{
+	margin: 15px;
+	height: 150px;
+	width: 250px;
+	background-image: url(SkillBG.jpg);
+	background-size: cover;
+	border: 2px solid deepskyblue;
+	border-radius: 20px;
+	font-size: 26px;
+	color: purple;
+}
+
+.MyEduH{
+	height: 100px;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.MyEduHText{
+	font-size: 48px;
+	font-weight: 800;
+	color: purple;
+	margin: 25px;
+}
+
+.MyEduBox{
+	height: 180px;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.MyEduBoxTextH{
+	font-size: 36px;
+	font-weight: 900;
+}
+
+.MyEduBoxText{
+	margin: 15px;
+	height: 150px;
+	width: 300px;
+	background-image: url(SkillBG.jpg);
+	background-size: cover;
+	border: 2px solid deepskyblue;
+	border-radius: 20px;
+	font-size: 26px;
+	color: purple;
+}
+
+/* Contact Page Content */
+
+.ContactBoxes{
+	background-image: url(ProjectBG.jpg);
+	background-size: cover;
+}
+
+.CMainHead{
+	height: 200px;
+	text-align: center;
+	border: 2px solid purple;
+}
+
+.ContactHead{
+	margin: 20px;
+	font-size: 48px;
+	font-weight: 800;
+	color: purple;
+}
+
+.ContactHeadT{
+	font-size: 32px;
+	font-weight: 600;
+	color: purple;
+}
+
+.ConBox{
+	display: flex;
+	justify-content: space-evenly;
+	color: purple;
+	border: 2px solid purple;
+}
+
+.ConBoxHead{
+	margin: 10px;
+	font-size: 36px;
+	font-weight: 600;
+}
+
+.ConBoxList{
+	font-size: 34px;
+	font-weight: 500;
+}
+
+.ConBoxListDiv{
+	margin: 25px;
+}
+
+.ConBoxForm{
+	margin: 25px;
+	font-size: 28px;
+}
+
+.ConBoxFormInput{
+	font-size: 20px;
+	color: mediumvioletred;
+	height: 30px;
+	width: 300px;
+	border: 2px solid purple;
+	border-radius: 25px;
+}
+
+.ConBoxFormTArea{
+	font-size: 20px;
+	color: mediumvioletred;
+	height: 100px;
+	width: 300px;
+	border: 2px solid purple;
+	border-radius: 25px;
+}
+
+.ConBoxFormSubmit{
+	align-items: center;
+	font-size: 28px;
+	color: mediumvioletred;
+	height: 50px;
+	width: 125px;
+	background: pink;
+	border: 2px solid purple;
+	border-radius: 25px;
+}
